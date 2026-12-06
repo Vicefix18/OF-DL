@@ -10,6 +10,8 @@ Solo descarga contenido al que tu cuenta ya tiene acceso. No salta muros de pago
 
 ## Instalación rápida en otra PC (sin compilar)
 
+📘 **Guía completa paso a paso: [INSTALAR.md](INSTALAR.md)**
+
 1. **Descarga el paquete.** En este repositorio entra en la carpeta [`release/`](release/), abre `vicefix-1.10.6-vicefix.1-win-x86.zip` y pulsa **Download** (o "View raw").
 2. **Descomprímelo** en una carpeta corta, por ejemplo `C:\vicefix`. Clic derecho, luego **Extraer todo**.
 3. **Instala FFmpeg** (una sola vez). Abre PowerShell y ejecuta:

@@ -390,3 +390,6 @@ venv/
 /__user_data__/
 paquete/cdm/devices/**/device_client_id_blob
 paquete/cdm/devices/**/device_private_key
+
+# vicefix: the ready-to-run package lives in /release (bin/Release stays ignored)
+!/release/
