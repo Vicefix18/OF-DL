@@ -1,0 +1,10 @@
+<Project>
+  <!-- Version and product info shared by every project of this fork -->
+  <PropertyGroup>
+    <Version>1.10.6.1</Version>
+    <InformationalVersion>1.10.6-vicefix.1</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Product>vicefix</Product>
+    <Authors>vicefix (fork); sim0n00ps (OF-DL original)</Authors>
+  </PropertyGroup>
+</Project>

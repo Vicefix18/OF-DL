@@ -1,0 +1,7 @@
+Pon aqui tus dos archivos de claves del CDM (no se incluyen en el repositorio):
+
+  device_client_id_blob
+  device_private_key
+
+Copialos de la carpeta cdm\devices\chrome_1610\ de tu instalacion anterior.
+Sin ellos, los videos con DRM no se pueden descargar.

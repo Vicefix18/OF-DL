@@ -1,0 +1,63 @@
+vicefix 1.10.6-vicefix.1 - instalacion rapida (Windows)
+Fork basado en OF-DL de sim0n00ps. Codigo: https://github.com/Vicefix18/OF-DL
+=========================================================================
+
+Esta carpeta ya trae el programa compilado. No hay que compilar nada.
+
+PASO 1 - Instalar FFmpeg (una sola vez)
+---------------------------------------
+Abre PowerShell y ejecuta:
+
+    winget install Gyan.FFmpeg
+
+Cierra y vuelve a abrir PowerShell. El programa lo encuentra solo.
+(Tambien vale copiar ffmpeg.exe y ffprobe.exe a esta misma carpeta.)
+
+PASO 2 - Rellenar auth.json (tu sesion)
+---------------------------------------
+1. Abre el navegador e inicia sesion en la web normalmente.
+2. Pulsa F12 -> pestana "Network" (Red).
+3. Recarga la pagina (F5) y escribe "api2" en el filtro.
+4. Haz clic en cualquier peticion -> seccion "Request Headers".
+5. Copia estos valores a auth.json (entre las comillas):
+
+     USER_ID    -> valor de la cabecera "user-id"
+     USER_AGENT -> valor de la cabecera "user-agent"
+     X_BC       -> valor de la cabecera "x-bc"
+     COOKIE     -> valor COMPLETO de la cabecera "cookie"
+
+Si mas adelante aparecen errores 401 o no encuentra nada, la sesion caduco:
+repite este paso.
+NO compartas nunca tu auth.json: da acceso a tu cuenta.
+
+PASO 3 - Claves del CDM (para videos con DRM)
+---------------------------------------------
+Copia device_client_id_blob y device_private_key a:
+
+    cdm\devices\chrome_1610\
+
+PASO 4 - rules.json
+-------------------
+Viene un rules.json de ejemplo que puede estar vencido.
+Si tienes uno mas nuevo (por ejemplo el de tu otra PC), reemplazalo.
+Si la lista de posts sale vacia o da 400/401/403 al listar, actualizalo.
+
+PASO 5 - Ejecutar
+-----------------
+Doble clic en "OF DL.exe".
+Las descargas se guardan en:  __user_data__\sites\OnlyFans\<creador>\
+(o en la carpeta que pongas en DownloadPath dentro de config.conf)
+
+AJUSTES UTILES en config.conf
+-----------------------------
+  CustomDate = "2026-01-01"       solo contenido desde esa fecha
+  MinVideoDurationSeconds = 60    salta videos de menos de 60 s (0 = off)
+  MaxConcurrentDownloads = 3      descargas simultaneas (1 a 5)
+  DownloadPath = ""               carpeta de descargas (usa \\ en la ruta)
+
+PROBLEMAS FRECUENTES
+--------------------
+- "Cannot locate FFmpeg": repite el paso 1 o copia ffmpeg.exe aqui.
+- 403 en videos: faltan las claves del CDM (paso 3).
+- 401 / lista vacia: sesion caducada (paso 2) o rules.json vencido (paso 4).
+- Ruta demasiado larga: pon DownloadPath = "C:\\OF" en config.conf.

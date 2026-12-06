@@ -1,0 +1,20 @@
+using OF_DL.Models.Entities.Common;
+
+namespace OF_DL.Models.Entities.Messages;
+
+public class SingleMessage
+{
+    public long Id { get; set; }
+
+    public string? Text { get; set; }
+
+    public double? Price { get; set; }
+
+    public DateTime? CreatedAt { get; set; }
+
+    public List<Medium>? Media { get; set; }
+
+    public List<object>? Previews { get; set; }
+
+    public FromUser? FromUser { get; set; }
+}
