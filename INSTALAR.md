@@ -10,12 +10,16 @@ No hace falta compilar nada. Tiempo aproximado: 10 minutos.
 
 ---
 
-## Paso 1: Descargar el paquete
+## Paso 1: Descargar el paquete (desde Releases)
 
-1. Entra en **https://github.com/Vicefix18/OF-DL** e inicia sesión.
-2. Abre la carpeta **`release`**.
-3. Haz clic en **`vicefix-1.10.6-vicefix.1-win-x86.zip`**.
-4. Pulsa el botón **Download** (icono ⬇ "Download raw file", arriba a la derecha).
+1. Inicia sesión en **https://github.com**. El repositorio es privado: sin sesión verás "404".
+2. Entra en **https://github.com/Vicefix18/OF-DL/releases/latest**.
+   (También desde la página del repositorio: columna derecha, sección **Releases**, versión **vicefix 1.10.6-vicefix.1**, marcada como *Latest*.)
+3. Baja hasta **Assets** y haz clic en **`vicefix-1.10.6-vicefix.1-win-x86.zip`** (33 MB). La descarga empieza directamente.
+
+> Ignora los enlaces "Source code (zip)" y "Source code (tar.gz)": son el código fuente, no el programa listo para usar.
+>
+> Alternativa: el mismo zip está en la carpeta [`release/`](release/) del repositorio (ábrelo y pulsa ⬇ *Download raw file*).
 
 ## Paso 2: Descomprimir
 
@@ -129,4 +133,4 @@ Las descargas se guardan en `C:\vicefix\__user_data__\sites\OnlyFans\<creador>\`
 
 ## Actualizar a una versión nueva
 
-Descarga el zip nuevo de `release`, descomprímelo **encima** de tu carpeta y conserva tus `auth.json`, `config.conf`, `rules.json`, `cdm\` y `users.db`. Para no sobrescribirlos, no copies esos archivos del zip nuevo.
+Descarga el zip de la versión más nueva en **[Releases](https://github.com/Vicefix18/OF-DL/releases/latest)**, descomprímelo **encima** de tu carpeta y conserva tus `auth.json`, `config.conf`, `rules.json`, `cdm\` y `users.db`. Para no sobrescribirlos, no copies esos archivos del zip nuevo.

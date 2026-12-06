@@ -12,7 +12,7 @@ Solo descarga contenido al que tu cuenta ya tiene acceso. No salta muros de pago
 
 📘 **Guía completa paso a paso: [INSTALAR.md](INSTALAR.md)**
 
-1. **Descarga el paquete.** En este repositorio entra en la carpeta [`release/`](release/), abre `vicefix-1.10.6-vicefix.1-win-x86.zip` y pulsa **Download** (o "View raw").
+1. **Descarga el paquete** desde **[Releases → última versión](https://github.com/Vicefix18/OF-DL/releases/latest)**: en *Assets*, `vicefix-1.10.6-vicefix.1-win-x86.zip`. No uses "Source code": ese es el código fuente.
 2. **Descomprímelo** en una carpeta corta, por ejemplo `C:\vicefix`. Clic derecho, luego **Extraer todo**.
 3. **Instala FFmpeg** (una sola vez). Abre PowerShell y ejecuta:
    ```powershell
@@ -88,6 +88,12 @@ Para regenerar el paquete listo para usar (`release\*.zip`) con las plantillas d
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\empaquetar.ps1
+```
+
+Para publicarlo como nueva Release (sube antes la versión en `Directory.Build.props`, por ejemplo `1.10.6-vicefix.2`):
+
+```powershell
+gh release create v1.10.6-vicefix.2 "release/vicefix-1.10.6-vicefix.2-win-x86.zip" --title "vicefix 1.10.6-vicefix.2" --notes "Cambios: ..."
 ```
 
 ## Aviso
